@@ -1,0 +1,13 @@
+.card {
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 300px;
+  background-color: rgb(241, 182, 182);
+  padding: 60px 60px;
+  /* padding-top: 60px; */
+  border: 10px solid rgb(82, 95, 95);
+  border-radius: 5px;
+}
+
+

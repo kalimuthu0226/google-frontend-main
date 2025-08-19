@@ -1,0 +1,23 @@
+body {
+  margin: 0px;
+}
+.red {
+  background: #c71226;
+  height: 100px;
+  margin: 30px 30px 30px 30px;
+
+}
+
+.blue {
+  background: #0d1b88;
+  height: 100px;
+  margin: 30px 30px 30px 30px;
+ 
+  }
+
+.green {
+  background: #397327;
+  height: 100px;
+  margin: 30px 30px 30px 30px;
+
+}
